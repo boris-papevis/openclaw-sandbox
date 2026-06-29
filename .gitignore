@@ -1,0 +1,28 @@
+# local runtime state
+/data/
+/backend/data/
+.env
+.env.*
+!.env.example
+
+# internal working notes
+docs/internal/
+
+# builds
+/.gradle/
+/.kotlin/
+/build/
+/backend/build/
+/frontend/dist/
+/frontend/node_modules/
+/frontend/tsconfig.tsbuildinfo
+
+# IDE / OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
+desktop.ini
+
+# logs
+*.log
